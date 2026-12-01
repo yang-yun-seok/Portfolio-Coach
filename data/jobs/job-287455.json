@@ -1,0 +1,34 @@
+{
+  "id": "crawled-287455",
+  "company": "기어세컨드",
+  "title": "[기어세컨드] AI 캐릭터 콘텐츠 기획·제작자",
+  "role": "AI/데이터",
+  "roles": [
+    "AI/데이터",
+    "기획"
+  ],
+  "reqSkills": [
+    "시나리오/퀘스트",
+    "시스템/컨텐츠 기획"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287455",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "슬레이어 키우기, 레츠고 레전드!, 프린세스메이커 : 예언의 아이들",
+  "gameCategory": "모바일게임, 멀티플랫폼게임 기타",
+  "employmentType": "계약직 (계약기간 : 6개월)",
+  "deadline": "채용시 마감",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "캐릭터, 시나리오, 컨텐츠, 스토리, 세계관, 서브컬처, 챗봇, 프롬프트",
+  "updatedAt": "2026-12-01",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-01T05:32:40.995Z",
+  "lastSeenAt": "2026-12-01T05:32:40.995Z",
+  "lastCrawledAt": "2026-12-01T05:32:40.995Z",
+  "inactiveAt": null
+}

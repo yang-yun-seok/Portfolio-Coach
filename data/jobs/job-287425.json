@@ -1,0 +1,32 @@
+{
+  "id": "crawled-287425",
+  "company": "신드롬즈",
+  "title": "[신드롬즈] 룩뎁 아티스트 채용 (리드 / 팀원)",
+  "role": "아트/UI",
+  "roles": [
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "3D"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287425",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "관련없음 기타",
+  "employmentType": "정규직",
+  "deadline": "채용시 마감",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "3D, 애니메이션",
+  "updatedAt": "2026-12-01",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-01T05:32:40.995Z",
+  "lastSeenAt": "2026-12-01T05:32:40.995Z",
+  "lastCrawledAt": "2026-12-01T05:32:40.995Z",
+  "inactiveAt": null
+}

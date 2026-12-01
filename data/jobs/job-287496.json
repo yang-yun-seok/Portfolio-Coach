@@ -1,0 +1,35 @@
+{
+  "id": "crawled-287496",
+  "company": "엔세이피아도쿄㈜",
+  "title": "[신규 서비스] UI 디자이너",
+  "role": "아트/UI",
+  "roles": [
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "UI/UX 기획",
+    "Unity",
+    "Photoshop",
+    "Figma"
+  ],
+  "reqExp": 3,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287496",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "포켓트윈, 헬로키티스윗파티, 고양이화가냐호",
+  "gameCategory": "모바일게임 Casual",
+  "employmentType": "계약직 (계약기간 : 6개월)",
+  "deadline": "~ 02/01(월)",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "경력 3년 이상",
+  "keywords": "인터페이스, UX·UI, 아바타, Unity, Photoshop, 서브컬쳐, Figma",
+  "updatedAt": "2026-12-01",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-01T05:32:40.995Z",
+  "lastSeenAt": "2026-12-01T05:32:40.995Z",
+  "lastCrawledAt": "2026-12-01T05:32:40.995Z",
+  "inactiveAt": null
+}

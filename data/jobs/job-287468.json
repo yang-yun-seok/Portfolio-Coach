@@ -1,0 +1,33 @@
+{
+  "id": "crawled-287468",
+  "company": "코그",
+  "title": "[신규RPG프로젝트] 2D배경, 3D배경, 애니메이션, 시네마틱",
+  "role": "아트/UI",
+  "roles": [
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "3ds Max",
+    "ZBrush"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287468",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "그랜드체이스, 엘소드, 커츠펠",
+  "gameCategory": "온라인PC게임 RPG",
+  "employmentType": "정규직",
+  "deadline": "채용시 마감",
+  "salary": "회사내규에 따름\n연봉검색",
+  "experience": "무관",
+  "keywords": "배경, 원화, 컨셉, 배경원화, 모델링, 3DSmax, Zbrush, 애니메이션, 시네마틱",
+  "updatedAt": "2026-12-01",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-01T05:32:40.995Z",
+  "lastSeenAt": "2026-12-01T05:32:40.995Z",
+  "lastCrawledAt": "2026-12-01T05:32:40.995Z",
+  "inactiveAt": null
+}

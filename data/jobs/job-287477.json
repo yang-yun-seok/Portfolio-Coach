@@ -1,0 +1,32 @@
+{
+  "id": "crawled-287477",
+  "company": "㈜테일게임즈",
+  "title": "[테일게임즈] 클라이언트 개발자 구인",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트"
+  ],
+  "reqSkills": [
+    "Unity"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287477",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "온라인PC게임, 모바일게임 RPG",
+  "employmentType": "프리랜서",
+  "deadline": "~ 12/30(수)",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "클라이언트, 유니티",
+  "updatedAt": "2026-12-01",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-01T05:32:40.995Z",
+  "lastSeenAt": "2026-12-01T05:32:40.995Z",
+  "lastCrawledAt": "2026-12-01T05:32:40.995Z",
+  "inactiveAt": null
+}
