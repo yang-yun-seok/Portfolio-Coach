@@ -1,0 +1,38 @@
+{
+  "id": "crawled-287511",
+  "company": "넥슨 (NEXON)",
+  "title": "[PC 던전앤파이터] 프로그래밍/기획/AI엔지니어 (근무지 제주)",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트",
+    "AI/데이터",
+    "기획",
+    "서버"
+  ],
+  "reqSkills": [
+    "C++",
+    "시스템/컨텐츠 기획",
+    "SQL",
+    "TCP/IP"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287511",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "던전앤파이터, 던전앤파이터 모바일, 사이퍼즈, 퍼스트 버서커 : 카잔",
+  "gameCategory": "온라인PC게임 RPG",
+  "employmentType": "정규직",
+  "deadline": "~ 12/21(월)",
+  "salary": "회사내규에 따름 / 면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "클라이언트, DirectX, C, C++, 게임기획, 컨텐츠, 서버, MS-SQL, SQL, 네트워크, 게임프로그래머, 게임이벤트기획, 게임유료화기획, AI엔지니어",
+  "updatedAt": "2026-12-02",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-02T12:53:01.994Z",
+  "lastSeenAt": "2026-12-02T12:53:01.994Z",
+  "lastCrawledAt": "2026-12-02T12:53:01.994Z",
+  "inactiveAt": null
+}

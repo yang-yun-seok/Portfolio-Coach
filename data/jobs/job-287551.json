@@ -1,0 +1,33 @@
+{
+  "id": "crawled-287551",
+  "company": "스마일게이트 (Smilegate)",
+  "title": "[샌드박스] 개발 조직 관리 Staff 모집",
+  "role": "기획",
+  "roles": [
+    "기획"
+  ],
+  "reqSkills": [
+    "사업PM",
+    "개발PM"
+  ],
+  "reqExp": 3,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287551",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "크로스파이어",
+  "gameCategory": "멀티플랫폼게임 기타",
+  "employmentType": "정규직",
+  "deadline": "~ 12/31(목)",
+  "salary": "회사내규에 따름\n연봉검색",
+  "experience": "경력 3년 이상",
+  "keywords": "게임기획, PM, PD, 전략기획, 사업PM, 커뮤니케이션, 문서작성, 개발PM, 시장분석, 이슈관리, 마일스톤, 행정관리",
+  "updatedAt": "2026-12-02",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-02T12:53:01.994Z",
+  "lastSeenAt": "2026-12-02T12:53:01.994Z",
+  "lastCrawledAt": "2026-12-02T12:53:01.994Z",
+  "inactiveAt": null
+}
