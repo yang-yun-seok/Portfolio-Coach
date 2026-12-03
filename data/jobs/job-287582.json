@@ -1,0 +1,33 @@
+{
+  "id": "crawled-287582",
+  "company": "㈜해긴",
+  "title": "[몬스터 수집형] 전투/스킬 기획자 모집",
+  "role": "기획",
+  "roles": [
+    "기획"
+  ],
+  "reqSkills": [
+    "시스템/컨텐츠 기획",
+    "전투/액션 기획"
+  ],
+  "reqExp": 3,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287582",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "플레이투게더, 홈런클래시, 프로야구 GO, 오버독스, 익스트림 골프, 라스트 헌터 K",
+  "gameCategory": "모바일게임 RPG, SNG",
+  "employmentType": "정규직",
+  "deadline": "채용시 마감",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "경력 3년 이상",
+  "keywords": "모바일, SNG, 게임기획, 시스템기획, 컨텐츠, 전투기획",
+  "updatedAt": "2026-12-03",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-03T17:02:24.497Z",
+  "lastSeenAt": "2026-12-03T17:02:24.497Z",
+  "lastCrawledAt": "2026-12-03T17:02:24.497Z",
+  "inactiveAt": null
+}

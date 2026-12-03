@@ -1,0 +1,32 @@
+{
+  "id": "crawled-287620",
+  "company": "게임베리 스튜디오",
+  "title": "[(주)게임베리 스튜디오] 게임 크리에이터형 개발자",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트"
+  ],
+  "reqSkills": [
+    "Unity"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287620",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "헌터키우기, 애쉬앤베일,조선좀비전, 그란젠카키우기, 다크클랜 등",
+  "gameCategory": "모바일게임 Casual, SNG",
+  "employmentType": "정규직",
+  "deadline": "채용시 마감",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "Unity, 게임프로그래밍",
+  "updatedAt": "2026-12-03",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-03T17:02:24.497Z",
+  "lastSeenAt": "2026-12-03T17:02:24.497Z",
+  "lastCrawledAt": "2026-12-03T17:02:24.497Z",
+  "inactiveAt": null
+}
