@@ -1,0 +1,35 @@
+{
+  "id": "crawled-287642",
+  "company": "㈜마이턴",
+  "title": "게임 개발 프로그래머 정규직 모집",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트"
+  ],
+  "reqSkills": [
+    "C++",
+    "iOS",
+    "Android",
+    "Unity"
+  ],
+  "reqExp": 1,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287642",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "라바 서바이벌",
+  "gameCategory": "모바일게임 RPG, Casual",
+  "employmentType": "정규직",
+  "deadline": "~ 01/08(금)",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "경력 1년 이상",
+  "keywords": "C, C++, 모바일, iOS, Android, 게임프로그래밍, 게임프로그래머",
+  "updatedAt": "2026-12-04",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-04T22:20:06.734Z",
+  "lastSeenAt": "2026-12-04T22:20:06.734Z",
+  "lastCrawledAt": "2026-12-04T22:20:06.734Z",
+  "inactiveAt": null
+}

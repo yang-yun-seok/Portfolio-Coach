@@ -1,11 +1,20 @@
 [
   {
-    "date": "2026-12-04",
-    "generatedAt": "2026-12-03T17:02:24.497Z",
+    "date": "2026-12-05",
+    "generatedAt": "2026-12-04T22:20:06.734Z",
     "referenceJobCount": 716,
-    "newJobsCount": 20,
+    "newJobsCount": 13,
     "activeJobsCount": 716,
     "lastCrawlStatus": "success",
+    "path": "./history/2026-12-05.json"
+  },
+  {
+    "date": "2026-12-04",
+    "generatedAt": null,
+    "referenceJobCount": 0,
+    "newJobsCount": 0,
+    "activeJobsCount": 0,
+    "lastCrawlStatus": "unknown",
     "path": "./history/2026-12-04.json"
   },
   {
