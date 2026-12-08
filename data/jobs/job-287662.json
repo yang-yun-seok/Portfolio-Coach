@@ -1,7 +1,7 @@
 {
-  "id": "crawled-284762",
+  "id": "crawled-287662",
   "company": "㈜바운더리",
-  "title": "[TARAE] 핵앤슬래시(PC/콘솔) 3D배경 레벨 제작 [계약직]",
+  "title": "[TARAE] 액션PRG(PC/콘솔) 3D배경 레벨 제작 [계약직]",
   "role": "아트/UI",
   "roles": [
     "아트/UI"
@@ -11,7 +11,7 @@
     "Unreal Engine"
   ],
   "reqExp": 1,
-  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=284762",
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287662",
   "hasAssignment": false,
   "assignmentType": "",
   "mainGame": "타래: 언바운드",
@@ -21,13 +21,13 @@
   "salary": "회사내규에 따름 / 면접 시 협의\n연봉검색",
   "experience": "경력 1년 이상",
   "keywords": "3D, 배경, 맵핑, 모델링, 언리얼, 콘솔, 최적화, 에셋, 액션RPG, 핵앤슬래시, 다크판타지, 동양, dark",
-  "updatedAt": "2026-09-09",
+  "updatedAt": "2026-12-08",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-09-09T18:20:22.770Z",
-  "lastSeenAt": "2026-12-06T22:15:30.319Z",
-  "lastCrawledAt": "2026-12-06T22:15:30.319Z",
+  "firstSeenAt": "2026-12-08T04:01:23.804Z",
+  "lastSeenAt": "2026-12-08T04:01:23.804Z",
+  "lastCrawledAt": "2026-12-08T04:01:23.804Z",
   "inactiveAt": null
 }

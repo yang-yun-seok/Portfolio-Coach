@@ -1,0 +1,32 @@
+{
+  "id": "crawled-287676",
+  "company": "플레이리스트",
+  "title": "플레이리스트 라이팅 아티스트 모집",
+  "role": "아트/UI",
+  "roles": [
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "Unreal Engine"
+  ],
+  "reqExp": 2,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287676",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "관련없음 관련없음",
+  "employmentType": "정규직, 계약직 후 정규직 전환 검토 (계약기간 : 6개월)",
+  "deadline": "채용시 마감",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "경력 2년 이상",
+  "keywords": "시네마틱, 언리얼, 라이팅아티스트",
+  "updatedAt": "2026-12-08",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-08T04:01:23.804Z",
+  "lastSeenAt": "2026-12-08T04:01:23.804Z",
+  "lastCrawledAt": "2026-12-08T04:01:23.804Z",
+  "inactiveAt": null
+}

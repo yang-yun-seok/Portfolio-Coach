@@ -1,0 +1,35 @@
+{
+  "id": "crawled-287689",
+  "company": "모라이",
+  "title": "물리기반 센서 시뮬레이션 Integration Engineer (1년 계약직)",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트",
+    "아트/UI",
+    "서버"
+  ],
+  "reqSkills": [
+    "3D",
+    "Unreal Engine"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287689",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "자율주행 시뮬레이션",
+  "gameCategory": "멀티플랫폼게임 Simulation",
+  "employmentType": "계약직 (계약기간 : 1년)",
+  "deadline": "~ 01/07(목)",
+  "salary": "회사내규에 따름 / 면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "3D, 시뮬레이션, UnrealEngine, 딥러닝, 자율주행, UnrealEngine5, Lidar, RADAR",
+  "updatedAt": "2026-12-08",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-08T04:01:23.804Z",
+  "lastSeenAt": "2026-12-08T04:01:23.804Z",
+  "lastCrawledAt": "2026-12-08T04:01:23.804Z",
+  "inactiveAt": null
+}

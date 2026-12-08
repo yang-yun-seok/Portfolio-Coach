@@ -1,7 +1,7 @@
 {
-  "id": "crawled-284763",
+  "id": "crawled-287661",
   "company": "㈜바운더리",
-  "title": "[TARAE] 핵앤슬래시(PC/콘솔) 애니메이터 모집 [계약직]",
+  "title": "[TARAE] 액션PRG(PC/콘솔) 애니메이터 모집 [계약직]",
   "role": "아트/UI",
   "roles": [
     "아트/UI"
@@ -11,7 +11,7 @@
     "Unreal Engine"
   ],
   "reqExp": 0,
-  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=284763",
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287661",
   "hasAssignment": false,
   "assignmentType": "",
   "mainGame": "타래: 언바운드",
@@ -21,13 +21,13 @@
   "salary": "회사내규에 따름 / 면접 시 협의\n연봉검색",
   "experience": "무관",
   "keywords": "모션, 애니메이션, 3DMax, 언리얼, 리깅, 콘솔, 액션RPG, 캡쳐, 핵앤슬래시, 다크판타지, 동양, dark, 연출용",
-  "updatedAt": "2026-09-09",
+  "updatedAt": "2026-12-08",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-09-09T18:20:22.770Z",
-  "lastSeenAt": "2026-12-06T22:15:30.319Z",
-  "lastCrawledAt": "2026-12-06T22:15:30.319Z",
+  "firstSeenAt": "2026-12-08T04:01:23.804Z",
+  "lastSeenAt": "2026-12-08T04:01:23.804Z",
+  "lastCrawledAt": "2026-12-08T04:01:23.804Z",
   "inactiveAt": null
 }
