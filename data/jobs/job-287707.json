@@ -1,0 +1,39 @@
+{
+  "id": "crawled-287707",
+  "company": "아카티비",
+  "title": "AR 3D graphic designer",
+  "role": "아트/UI",
+  "roles": [
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "3D",
+    "3ds Max",
+    "Maya",
+    "Unity",
+    "Unreal Engine",
+    "Photoshop",
+    "Illustrator",
+    "ZBrush"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287707",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "관련없음 관련없음",
+  "employmentType": "계약직 (계약기간 : 2개월)",
+  "deadline": "~ 12/25(금)",
+  "salary": "회사내규에 따름 / 면접 시 협의\n연봉검색",
+  "experience": "신입",
+  "keywords": "3D, 맵핑, 3DSmax, 텍스쳐, 애니메이션, CharacterStudio, 3DMax, Maya, Unity",
+  "updatedAt": "2026-12-09",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-09T01:09:36.139Z",
+  "lastSeenAt": "2026-12-09T01:09:36.139Z",
+  "lastCrawledAt": "2026-12-09T01:09:36.139Z",
+  "inactiveAt": null
+}

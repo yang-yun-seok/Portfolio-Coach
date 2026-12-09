@@ -1,0 +1,35 @@
+{
+  "id": "crawled-287715",
+  "company": "스프링컴즈",
+  "title": "[스프링컴즈] 캐주얼 게임 기획자(신입/경력)",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트",
+    "기획"
+  ],
+  "reqSkills": [
+    "밸런싱",
+    "시스템/컨텐츠 기획",
+    "UI/UX 기획"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287715",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "머지스위츠,킹덤워즈,쥬얼스템플,후르츠포레스트,어비스외30종",
+  "gameCategory": "모바일게임 Casual",
+  "employmentType": "정규직",
+  "deadline": "채용시 마감",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "게임기획, PM, PD, 밸런스기획, 시스템기획, UI·UX",
+  "updatedAt": "2026-12-09",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-09T01:09:36.139Z",
+  "lastSeenAt": "2026-12-09T01:09:36.139Z",
+  "lastCrawledAt": "2026-12-09T01:09:36.139Z",
+  "inactiveAt": null
+}

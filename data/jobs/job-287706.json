@@ -1,0 +1,33 @@
+{
+  "id": "crawled-287706",
+  "company": "열림커뮤니케이션",
+  "title": "열림커뮤니케이션 [부활얍카] 게임 그래픽 신입 채용",
+  "role": "아트/UI",
+  "roles": [
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "3D",
+    "3ds Max"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287706",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "얍카, 부활얍카, 발키리스카이, 소환대전큐이, 비틀온라인, 네버엔딩러브, 별이열한살",
+  "gameCategory": "온라인PC게임 RPG, Casual",
+  "employmentType": "정규직",
+  "deadline": "채용시 마감",
+  "salary": "2,800~3,000만원\n연봉검색",
+  "experience": "무관",
+  "keywords": "3D, 배경, 모델링, 3DSmax, 이펙트, Substance, blender",
+  "updatedAt": "2026-12-09",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-09T01:09:36.139Z",
+  "lastSeenAt": "2026-12-09T01:09:36.139Z",
+  "lastCrawledAt": "2026-12-09T01:09:36.139Z",
+  "inactiveAt": null
+}

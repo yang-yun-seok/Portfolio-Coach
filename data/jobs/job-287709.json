@@ -1,0 +1,36 @@
+{
+  "id": "crawled-287709",
+  "company": "아카티비",
+  "title": "VPS기반 AR unity project 개발자 구인",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트"
+  ],
+  "reqSkills": [
+    "iOS",
+    "Android",
+    "Python",
+    "Unity",
+    "Git/SVN"
+  ],
+  "reqExp": 2,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287709",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "관련없음 관련없음",
+  "employmentType": "계약직 후 정규직 전환 검토 (계약기간 : 3개월)",
+  "deadline": "~ 12/26(토)",
+  "salary": "회사내규에 따름\n연봉검색",
+  "experience": "경력 2년 이상",
+  "keywords": "클라이언트, 모바일, iOS, Android, 게임프로그래밍, VR, AR",
+  "updatedAt": "2026-12-09",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-09T01:09:36.139Z",
+  "lastSeenAt": "2026-12-09T01:09:36.139Z",
+  "lastCrawledAt": "2026-12-09T01:09:36.139Z",
+  "inactiveAt": null
+}

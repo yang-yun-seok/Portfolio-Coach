@@ -1,0 +1,35 @@
+{
+  "id": "crawled-287703",
+  "company": "스마일게이트 (Smilegate)",
+  "title": "[샌드박스] PvP 레벨기획 담당 모집",
+  "role": "기획",
+  "roles": [
+    "기획"
+  ],
+  "reqSkills": [
+    "레벨 디자인",
+    "밸런싱",
+    "시스템/컨텐츠 기획",
+    "Unity"
+  ],
+  "reqExp": 3,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287703",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "크로스파이어",
+  "gameCategory": "온라인PC게임 Shooting",
+  "employmentType": "정규직",
+  "deadline": "~ 12/31(목)",
+  "salary": "회사내규에 따름\n연봉검색",
+  "experience": "경력 3년 이상",
+  "keywords": "레벨, 게임기획, 밸런스기획, 레벨기획, 컨텐츠",
+  "updatedAt": "2026-12-09",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-09T01:09:36.139Z",
+  "lastSeenAt": "2026-12-09T01:09:36.139Z",
+  "lastCrawledAt": "2026-12-09T01:09:36.139Z",
+  "inactiveAt": null
+}
