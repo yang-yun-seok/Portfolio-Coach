@@ -1,0 +1,36 @@
+{
+  "id": "crawled-287747",
+  "company": "빅파이어게임즈",
+  "title": "[NC-빅파이어게임즈][단기계약직][신더시티] GUI 아티스트 모집",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트",
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "UI/UX 기획",
+    "Illustrator",
+    "Photoshop",
+    "Unreal Engine"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287747",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "온라인PC게임, 콘솔게임 Shooting",
+  "employmentType": "계약직 (계약기간 : 3개월)",
+  "deadline": "~ 02/28(일)",
+  "salary": "회사내규에 따름\n연봉검색",
+  "experience": "신입",
+  "keywords": "인터페이스, UX·UI, 모션, 일러스트, 포토샵, 일러스트레이터, FPS, 게임UI, Shooting, 언리얼엔진, 2D리소스, TPS, 게임UX, 모션디자인, 아이콘디자인, UE5, 언리얼엔진5, 빅파이어, bigfire",
+  "updatedAt": "2026-12-10",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-10T05:29:07.781Z",
+  "lastSeenAt": "2026-12-10T05:29:07.781Z",
+  "lastCrawledAt": "2026-12-10T05:29:07.781Z",
+  "inactiveAt": null
+}

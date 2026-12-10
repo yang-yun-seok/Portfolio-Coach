@@ -1,0 +1,40 @@
+{
+  "id": "crawled-287762",
+  "company": "㈔한국인공지능게임협",
+  "title": "[AI부트캠프] 일주일 만에 18억! 제2의 슬롯바운드 개발자는 누규!!",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트",
+    "AI/데이터",
+    "기획"
+  ],
+  "reqSkills": [
+    "3D",
+    "밸런싱",
+    "레벨 디자인",
+    "시스템/컨텐츠 기획",
+    "UI/UX 기획",
+    "C#",
+    "Unity"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287762",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "온라인PC게임, 웹게임 RPG, 메타버스",
+  "employmentType": "정규직",
+  "deadline": "~ 12/31(목)",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "3D, 게임기획, PM, 밸런스기획, 레벨기획, 시스템기획, UI·UX, C#, 웹UI, 유니티, 게임프로그래밍, VR, 게임디자인",
+  "updatedAt": "2026-12-10",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-10T05:29:07.781Z",
+  "lastSeenAt": "2026-12-10T05:29:07.781Z",
+  "lastCrawledAt": "2026-12-10T05:29:07.781Z",
+  "inactiveAt": null
+}
