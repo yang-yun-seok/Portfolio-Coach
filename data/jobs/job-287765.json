@@ -1,0 +1,33 @@
+{
+  "id": "crawled-287765",
+  "company": "㈜콩코드 (Concode Co",
+  "title": "[콩코드] 그레이테일 환경 오브젝트 제작 계약직 모집 (3D 로우폴리 모델링 + 픽셀 텍스처)",
+  "role": "아트/UI",
+  "roles": [
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "3D",
+    "도트 아트"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287765",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "집에갈고양",
+  "gameCategory": "콘솔게임, 멀티플랫폼게임 기타",
+  "employmentType": "계약직 (계약기간 : 2개월)",
+  "deadline": "~ 01/10(일)",
+  "salary": "1개월당 / 2,500,000원\n연봉검색",
+  "experience": "무관",
+  "keywords": "3D, 배경, 도트, 픽셀, 배경도트, 모델링, 로우폴리곤, 텍스쳐, blender, 인디게임, aseprite, Blockbench",
+  "updatedAt": "2026-12-11",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-11T07:28:29.406Z",
+  "lastSeenAt": "2026-12-11T07:28:29.406Z",
+  "lastCrawledAt": "2026-12-11T07:28:29.406Z",
+  "inactiveAt": null
+}

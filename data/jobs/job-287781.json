@@ -1,0 +1,35 @@
+{
+  "id": "crawled-287781",
+  "company": "㈜AIRCAP",
+  "title": "[아가타] 캐릭터 원화가 모집",
+  "role": "아트/UI",
+  "roles": [
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "UI/UX 기획",
+    "Illustrator",
+    "Photoshop",
+    "도트 아트"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287781",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "AGATHA",
+  "gameCategory": "온라인PC게임, 모바일게임 RPG, Casual",
+  "employmentType": "정규직",
+  "deadline": "채용시 마감",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "인터페이스, UX·UI, 배경, 원화, 일러스트, 캐릭터원화, 컨셉, 배경원화, 포토샵, 페인터, 도트, 픽셀, 아바타, 캐릭터도트, 배경도트, 핸드드로잉, 몬스터, 캐릭터",
+  "updatedAt": "2026-12-11",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-11T07:28:29.406Z",
+  "lastSeenAt": "2026-12-11T07:28:29.406Z",
+  "lastCrawledAt": "2026-12-11T07:28:29.406Z",
+  "inactiveAt": null
+}
