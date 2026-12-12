@@ -1,5 +1,5 @@
 {
-  "id": "crawled-286961",
+  "id": "crawled-287804",
   "company": "㈜에이버튼",
   "title": "[Guns & Dragons] 애니메이터",
   "role": "아트/UI",
@@ -10,7 +10,7 @@
     "3ds Max"
   ],
   "reqExp": 3,
-  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=286961",
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287804",
   "hasAssignment": false,
   "assignmentType": "",
   "mainGame": "제우스, 건즈앤드래곤즈, EA",
@@ -20,13 +20,13 @@
   "salary": "회사내규에 따름 / 면접 시 협의\n연봉검색",
   "experience": "경력 3년 이상",
   "keywords": "3DSmax, 애니메이션, 시네마틱, 리깅, 모션캡처, 시퀀스",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-12",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-11-13T21:12:36.072Z",
-  "lastSeenAt": "2026-12-11T07:28:29.406Z",
-  "lastCrawledAt": "2026-12-11T07:28:29.406Z",
+  "firstSeenAt": "2026-12-12T07:24:05.881Z",
+  "lastSeenAt": "2026-12-12T07:24:05.881Z",
+  "lastCrawledAt": "2026-12-12T07:24:05.881Z",
   "inactiveAt": null
 }
