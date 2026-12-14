@@ -1,0 +1,36 @@
+{
+  "id": "crawled-287844",
+  "company": "㈔한국인공지능게임협",
+  "title": "쉽게 AI로 만드는 나만의 게임! 게임 부트캠프!",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트",
+    "AI/데이터",
+    "기획"
+  ],
+  "reqSkills": [
+    "3D",
+    "C#",
+    "Unity"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287844",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "온라인PC게임, 웹게임 RPG, 메타버스",
+  "employmentType": "정규직",
+  "deadline": "~ 12/31(목)",
+  "salary": "회사내규에 따름 / 면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "3D, 게임기획, C#, 유니티, 게임프로그래밍, VR, 게임디자인",
+  "updatedAt": "2026-12-14",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-14T05:27:12.454Z",
+  "lastSeenAt": "2026-12-14T05:27:12.454Z",
+  "lastCrawledAt": "2026-12-14T05:27:12.454Z",
+  "inactiveAt": null
+}
