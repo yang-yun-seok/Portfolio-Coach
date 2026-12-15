@@ -1,0 +1,35 @@
+{
+  "id": "crawled-287873",
+  "company": "㈜위메이드",
+  "title": "[위메이드엑스알] AI 엔지니어 (체험형 인턴)",
+  "role": "AI/데이터",
+  "roles": [
+    "AI/데이터"
+  ],
+  "reqSkills": [
+    "C++",
+    "Python",
+    "C#",
+    "Machine Learning"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287873",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "나이트크로우, 미르4, 미르의 전설 2,3 등",
+  "gameCategory": "온라인PC게임, 모바일게임 RPG",
+  "employmentType": "인턴직 (3개월~6개월 미만)",
+  "deadline": "~ 01/13(수)",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "C++, Python, C#, AI, 엔지니어링, 프롬프트, 컨텍스트, 하네스, 루프",
+  "updatedAt": "2026-12-15",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-15T11:52:16.807Z",
+  "lastSeenAt": "2026-12-15T11:52:16.807Z",
+  "lastCrawledAt": "2026-12-15T11:52:16.807Z",
+  "inactiveAt": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "crawled-287835",
+  "company": "NC",
+  "title": "[NC][단기계약직][리니지2] 3D 배경모델러 모집",
+  "role": "아트/UI",
+  "roles": [
+    "아트/UI",
+    "클라이언트"
+  ],
+  "reqSkills": [
+    "3D",
+    "3ds Max",
+    "Photoshop",
+    "Unreal Engine"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287835",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "리니지, 리니지Ⅱ, AION 등",
+  "gameCategory": "온라인PC게임, 모바일게임 RPG",
+  "employmentType": "계약직 (계약기간 : 협의 후 결정)",
+  "deadline": "~ 01/29(금)",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "신입",
+  "keywords": "3D, 모델링, 3DSmax, Photoshop, 배경모델러, 아트리소스관리, 엔씨",
+  "updatedAt": "2026-12-15",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-15T11:52:16.807Z",
+  "lastSeenAt": "2026-12-15T11:52:16.807Z",
+  "lastCrawledAt": "2026-12-15T11:52:16.807Z",
+  "inactiveAt": null
+}
