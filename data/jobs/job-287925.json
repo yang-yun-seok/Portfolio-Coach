@@ -1,34 +1,32 @@
 {
-  "id": "crawled-287393",
+  "id": "crawled-287925",
   "company": "드림에이지(구 HYBE IM)",
-  "title": "[DRIMAGE-A스튜디오] 게임 기획 (시나리오/콘텐츠 기획)",
+  "title": "[DRIMAGE-K스튜디오] 게임 시스템 기획(MMORPG)",
   "role": "기획",
   "roles": [
     "기획"
   ],
   "reqSkills": [
-    "시스템/컨텐츠 기획",
-    "Unity",
-    "Unreal Engine"
+    "시스템/컨텐츠 기획"
   ],
-  "reqExp": 1,
-  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287393",
+  "reqExp": 3,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287925",
   "hasAssignment": false,
   "assignmentType": "",
   "mainGame": "인더섬 with BTS, 리듬하이브, 별이되어라2 베다의 기사들, 아키텍트:랜드오브 엑자일",
   "gameCategory": "모바일게임, 멀티플랫폼게임 RPG",
   "employmentType": "정규직",
-  "deadline": "~ 01/27(수)",
+  "deadline": "~ 02/16(화)",
   "salary": "회사내규에 따름\n연봉검색",
-  "experience": "경력 1년 이상",
+  "experience": "경력 3년 이상",
   "keywords": "컨텐츠, 기획, 시스템, 게임",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-16",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-12-03T17:02:24.497Z",
-  "lastSeenAt": "2026-12-15T15:21:18.252Z",
-  "lastCrawledAt": "2026-12-15T15:21:18.252Z",
+  "firstSeenAt": "2026-12-16T07:18:49.870Z",
+  "lastSeenAt": "2026-12-16T07:18:49.870Z",
+  "lastCrawledAt": "2026-12-16T07:18:49.870Z",
   "inactiveAt": null
 }

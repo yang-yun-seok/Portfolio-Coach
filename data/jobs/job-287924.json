@@ -1,33 +1,34 @@
 {
-  "id": "crawled-286085",
+  "id": "crawled-287924",
   "company": "드림에이지(구 HYBE IM)",
-  "title": "[DRIMAGE-K스튜디오] 배경 컨셉 아티스트(MMORPG)",
-  "role": "아트/UI",
+  "title": "[DRIMAGE-K스튜디오] 게임 기획(밸런스)",
+  "role": "기획",
   "roles": [
-    "아트/UI"
+    "기획"
   ],
   "reqSkills": [
-    "Illustrator",
-    "Unreal Engine"
+    "시스템/컨텐츠 기획",
+    "데이터 분석",
+    "Excel"
   ],
   "reqExp": 3,
-  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=286085",
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287924",
   "hasAssignment": false,
   "assignmentType": "",
   "mainGame": "인더섬 with BTS, 리듬하이브, 별이되어라2 베다의 기사들, 아키텍트:랜드오브 엑자일",
   "gameCategory": "모바일게임, 멀티플랫폼게임 RPG",
   "employmentType": "정규직",
-  "deadline": "~ 12/19(토)",
+  "deadline": "~ 02/16(화)",
   "salary": "회사내규에 따름\n연봉검색",
   "experience": "경력 3년 이상",
-  "keywords": "배경, 일러스트",
-  "updatedAt": "2026-10-19",
+  "keywords": "컨텐츠, 기획, 시스템, 게임",
+  "updatedAt": "2026-12-16",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-10-19T20:23:35.663Z",
-  "lastSeenAt": "2026-12-15T15:21:18.252Z",
-  "lastCrawledAt": "2026-12-15T15:21:18.252Z",
+  "firstSeenAt": "2026-12-16T07:18:49.870Z",
+  "lastSeenAt": "2026-12-16T07:18:49.870Z",
+  "lastCrawledAt": "2026-12-16T07:18:49.870Z",
   "inactiveAt": null
 }
