@@ -1,0 +1,36 @@
+{
+  "id": "crawled-287977",
+  "company": "㈜와일드플랜",
+  "title": "[와일드플랜] 콘솔/PC 3D 액션 게임 ’레메게톤’ 배경 모델러 채용",
+  "role": "아트/UI",
+  "roles": [
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "3D",
+    "3ds Max",
+    "Unity",
+    "Maya",
+    "ZBrush"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287977",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "레메게톤",
+  "gameCategory": "콘솔게임 RPG",
+  "employmentType": "정규직, 계약직 (계약기간 : 10개월)",
+  "deadline": "~ 01/17(일)",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "3D, 배경, 맵핑, 모델링, 3DSmax, 텍스쳐",
+  "updatedAt": "2026-12-17",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-17T19:31:56.019Z",
+  "lastSeenAt": "2026-12-17T19:31:56.019Z",
+  "lastCrawledAt": "2026-12-17T19:31:56.019Z",
+  "inactiveAt": null
+}

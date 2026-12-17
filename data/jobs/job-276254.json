@@ -21,13 +21,13 @@
   "salary": "회사내규에 따름 / 면접 시 협의\n연봉검색",
   "experience": "경력 2년 이상",
   "keywords": "연구개발, 기술개발, AI, 데이터, 에이전트, 멀티모달, VLA",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-12-16T23:44:18.122Z",
-  "lastSeenAt": "2026-12-16T23:44:18.122Z",
-  "lastCrawledAt": "2026-12-16T23:44:18.122Z",
+  "firstSeenAt": "2026-12-17T19:31:56.019Z",
+  "lastSeenAt": "2026-12-17T19:31:56.019Z",
+  "lastCrawledAt": "2026-12-17T19:31:56.019Z",
   "inactiveAt": null
 }
