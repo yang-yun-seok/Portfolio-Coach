@@ -1,5 +1,5 @@
 {
-  "id": "crawled-287113",
+  "id": "crawled-287980",
   "company": "㈜콩스튜디오코리아",
   "title": "[Project MAZE] 전투 기획자 모집 (경력 3년 이상)",
   "role": "기획",
@@ -12,7 +12,7 @@
     "전투/액션 기획"
   ],
   "reqExp": 3,
-  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287113",
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287980",
   "hasAssignment": false,
   "assignmentType": "",
   "mainGame": "가디언테일즈",
@@ -22,13 +22,13 @@
   "salary": "면접 시 협의\n연봉검색",
   "experience": "경력 3년 이상",
   "keywords": "Unity, 기획, 밸런스, 액션, 전투, RPG, 서브컬쳐",
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-12-18",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-11-18T22:29:58.611Z",
-  "lastSeenAt": "2026-12-17T19:31:56.019Z",
-  "lastCrawledAt": "2026-12-17T19:31:56.019Z",
+  "firstSeenAt": "2026-12-18T19:30:39.817Z",
+  "lastSeenAt": "2026-12-18T19:30:39.817Z",
+  "lastCrawledAt": "2026-12-18T19:30:39.817Z",
   "inactiveAt": null
 }

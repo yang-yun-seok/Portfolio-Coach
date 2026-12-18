@@ -1,7 +1,7 @@
 {
-  "id": "crawled-285327",
+  "id": "crawled-288005",
   "company": "컴투스 (Com2uS)",
-  "title": "[컴투스] [야구 프로젝트] 게임서버 프로그래머 (3년 이상)",
+  "title": "[컴투스] 서머너즈워 차기 RPG 밸런스 기획 (3년 이상)",
   "role": "클라이언트",
   "roles": [
     "클라이언트",
@@ -15,7 +15,7 @@
     "Unreal Engine"
   ],
   "reqExp": 3,
-  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=285327",
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288005",
   "hasAssignment": false,
   "assignmentType": "",
   "mainGame": "서머너즈워, 프로야구시리즈, 낚시의신, 서머너즈워:백년전쟁 등",
@@ -25,13 +25,13 @@
   "salary": "회사내규에 따름\n연봉검색",
   "experience": "경력 3년 이상",
   "keywords": "C++, 컨텐츠, MySQL, C#, 서버, SQL, DB, Linux, 클라우드, 언리얼, 게임프로그래밍, 게임프로그래머, 매지닝",
-  "updatedAt": "2026-09-28",
+  "updatedAt": "2026-12-18",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-09-28T21:06:29.301Z",
-  "lastSeenAt": "2026-12-17T19:31:56.019Z",
-  "lastCrawledAt": "2026-12-17T19:31:56.019Z",
+  "firstSeenAt": "2026-12-18T19:30:39.817Z",
+  "lastSeenAt": "2026-12-18T19:30:39.817Z",
+  "lastCrawledAt": "2026-12-18T19:30:39.817Z",
   "inactiveAt": null
 }

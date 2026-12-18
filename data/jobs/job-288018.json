@@ -1,0 +1,36 @@
+{
+  "id": "crawled-288018",
+  "company": "㈜이스트게임즈",
+  "title": "[신입] MMORPG 3D 그래픽 아티스트",
+  "role": "아트/UI",
+  "roles": [
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "3D",
+    "3ds Max",
+    "Maya",
+    "시스템/컨텐츠 기획",
+    "Python"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288018",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "카발RED, 카발온라인, 카발모바일",
+  "gameCategory": "온라인PC게임, 모바일게임 RPG",
+  "employmentType": "정규직",
+  "deadline": "채용시 마감",
+  "salary": "회사내규에 따름\n연봉검색",
+  "experience": "신입",
+  "keywords": "3D, 배경, 모델링, 3DSmax, 캐릭터, 텍스쳐, 애니메이션, 3DMax, Maya, 오브젝트, 이펙트, FX, 게임기획, 시스템기획, 컨텐츠, 콘텐츠구조설계, 콘텐츠데이터",
+  "updatedAt": "2026-12-18",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-18T19:30:39.817Z",
+  "lastSeenAt": "2026-12-18T19:30:39.817Z",
+  "lastCrawledAt": "2026-12-18T19:30:39.817Z",
+  "inactiveAt": null
+}

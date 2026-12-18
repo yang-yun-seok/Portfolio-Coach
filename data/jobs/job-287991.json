@@ -1,5 +1,5 @@
 {
-  "id": "crawled-285139",
+  "id": "crawled-287991",
   "company": "컴투스 (Com2uS)",
   "title": "[컴투스] [AX HUB] 게임 콘텐츠 AI 응용 개발 (전문연구요원)",
   "role": "클라이언트",
@@ -12,7 +12,7 @@
     "Python"
   ],
   "reqExp": 0,
-  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=285139",
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287991",
   "hasAssignment": false,
   "assignmentType": "",
   "mainGame": "서머너즈워, 프로야구시리즈, 낚시의신, 서머너즈워:백년전쟁 등",
@@ -22,13 +22,13 @@
   "salary": "회사내규에 따름\n연봉검색",
   "experience": "무관",
   "keywords": "API, AI, Tensorflow, ML, ,Python, PyTorch, DL, LLM",
-  "updatedAt": "2026-09-21",
+  "updatedAt": "2026-12-18",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-09-21T19:54:48.253Z",
-  "lastSeenAt": "2026-12-17T19:31:56.019Z",
-  "lastCrawledAt": "2026-12-17T19:31:56.019Z",
+  "firstSeenAt": "2026-12-18T19:30:39.817Z",
+  "lastSeenAt": "2026-12-18T19:30:39.817Z",
+  "lastCrawledAt": "2026-12-18T19:30:39.817Z",
   "inactiveAt": null
 }

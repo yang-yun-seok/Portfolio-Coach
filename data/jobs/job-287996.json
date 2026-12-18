@@ -1,17 +1,17 @@
 {
-  "id": "crawled-285148",
+  "id": "crawled-287996",
   "company": "컴투스 (Com2uS)",
-  "title": "[컴투스] [서머너즈워] 이펙터 (3년 이상)",
-  "role": "아트/UI",
+  "title": "[컴투스] 게임 시나리오·세계관 설정 기획자 (3년 이상)",
+  "role": "기획",
   "roles": [
-    "아트/UI"
+    "기획"
   ],
   "reqSkills": [
-    "3D",
-    "Unity"
+    "시나리오/퀘스트",
+    "시스템/컨텐츠 기획"
   ],
   "reqExp": 3,
-  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=285148",
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287996",
   "hasAssignment": false,
   "assignmentType": "",
   "mainGame": "서머너즈워, 프로야구시리즈, 낚시의신, 서머너즈워:백년전쟁 등",
@@ -20,14 +20,14 @@
   "deadline": "상시채용",
   "salary": "회사내규에 따름\n연봉검색",
   "experience": "경력 3년 이상",
-  "keywords": "모바일, 3D, 이펙트, FX, Unity, 게임이펙트, 쉐이더",
-  "updatedAt": "2026-09-21",
+  "keywords": "모바일, 컨셉, 시나리오, 컨텐츠, 스크립트, mmorpg, 대사",
+  "updatedAt": "2026-12-18",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-09-21T19:54:48.253Z",
-  "lastSeenAt": "2026-12-17T19:31:56.019Z",
-  "lastCrawledAt": "2026-12-17T19:31:56.019Z",
+  "firstSeenAt": "2026-12-18T19:30:39.817Z",
+  "lastSeenAt": "2026-12-18T19:30:39.817Z",
+  "lastCrawledAt": "2026-12-18T19:30:39.817Z",
   "inactiveAt": null
 }
