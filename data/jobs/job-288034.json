@@ -1,0 +1,32 @@
+{
+  "id": "crawled-288034",
+  "company": "냥팜",
+  "title": "컨텐츠 기획자 구인합니다.",
+  "role": "기획",
+  "roles": [
+    "기획"
+  ],
+  "reqSkills": [
+    "시스템/컨텐츠 기획"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288034",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "온라인PC게임, 모바일게임 메타버스, 기타",
+  "employmentType": "정규직, 프리랜서",
+  "deadline": "채용시 마감",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "시스템기획, 컨텐츠",
+  "updatedAt": "2026-12-20",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-20T20:59:56.540Z",
+  "lastSeenAt": "2026-12-20T20:59:56.540Z",
+  "lastCrawledAt": "2026-12-20T20:59:56.540Z",
+  "inactiveAt": null
+}
