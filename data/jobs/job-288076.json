@@ -1,0 +1,34 @@
+{
+  "id": "crawled-288076",
+  "company": "㈜와일드플랜",
+  "title": "[와일드플랜] 3D 액션 게임 ’레메게톤’ 캐릭터 몬스터 애니메이터 채용 (Unity / PC·콘솔)",
+  "role": "아트/UI",
+  "roles": [
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "3D",
+    "3ds Max",
+    "Unity"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288076",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "레메게톤",
+  "gameCategory": "콘솔게임, 멀티플랫폼게임 RPG",
+  "employmentType": "정규직, 계약직 (계약기간 : 11개월)",
+  "deadline": "채용시 마감",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "신입",
+  "keywords": "3D, 3DSmax, 캐릭터, 애니메이션",
+  "updatedAt": "2026-12-22",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-22T00:00:31.262Z",
+  "lastSeenAt": "2026-12-22T00:00:31.262Z",
+  "lastCrawledAt": "2026-12-22T00:00:31.262Z",
+  "inactiveAt": null
+}

@@ -1,7 +1,7 @@
 {
-  "id": "crawled-288006",
+  "id": "crawled-288079",
   "company": "㈔한국인공지능게임협",
-  "title": "클릭부터 배우는, 게임 개발 대기업 부트캠프!",
+  "title": "클릭부터 배우고, 딸깍으로 만드는 AI 대기업 게임개발 부트캠프!",
   "role": "클라이언트",
   "roles": [
     "클라이언트",
@@ -15,7 +15,7 @@
     "Unity"
   ],
   "reqExp": 0,
-  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288006",
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288079",
   "hasAssignment": false,
   "assignmentType": "",
   "mainGame": "-",
@@ -25,13 +25,13 @@
   "salary": "회사내규에 따름 / 면접 시 협의\n연봉검색",
   "experience": "무관",
   "keywords": "3D, 게임기획, C#, 유니티, 게임프로그래밍, VR, 게임디자인",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-22",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-12-18T19:30:39.817Z",
-  "lastSeenAt": "2026-12-20T20:59:56.540Z",
-  "lastCrawledAt": "2026-12-20T20:59:56.540Z",
+  "firstSeenAt": "2026-12-22T00:00:31.262Z",
+  "lastSeenAt": "2026-12-22T00:00:31.262Z",
+  "lastCrawledAt": "2026-12-22T00:00:31.262Z",
   "inactiveAt": null
 }

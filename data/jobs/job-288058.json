@@ -1,0 +1,31 @@
+{
+  "id": "crawled-288058",
+  "company": "㈜에스씨에이게임대전",
+  "title": "[SBS아카데미게임학원 대전점] 교육부 유니티 강사 채용",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트",
+    "AI/데이터"
+  ],
+  "reqSkills": [],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288058",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "온라인PC게임, 모바일게임 RPG, Casual",
+  "employmentType": "프리랜서",
+  "deadline": "상시채용",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "클라이언트, 연구개발, 기술개발, 게임프로그래밍, 게임프로그래머",
+  "updatedAt": "2026-12-22",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-22T00:00:31.262Z",
+  "lastSeenAt": "2026-12-22T00:00:31.262Z",
+  "lastCrawledAt": "2026-12-22T00:00:31.262Z",
+  "inactiveAt": null
+}
