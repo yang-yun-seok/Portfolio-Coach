@@ -1,0 +1,38 @@
+{
+  "id": "crawled-288103",
+  "company": "유비씨",
+  "title": "㈜유비씨 Unreal Engine 개발자 채용",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트",
+    "AI/데이터",
+    "아트/UI"
+  ],
+  "reqSkills": [
+    "C++",
+    "3D",
+    "Unreal Engine",
+    "Unity",
+    "데이터 분석"
+  ],
+  "reqExp": 3,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288103",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "관련없음 관련없음",
+  "employmentType": "정규직, 프리랜서",
+  "deadline": "~ 01/22(금)",
+  "salary": "회사내규에 따름 / 면접 시 협의\n연봉검색",
+  "experience": "경력 3년 이상",
+  "keywords": "VisualC++, API, C++, 3D, 연구개발, Unreal",
+  "updatedAt": "2026-12-22",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-22T20:42:01.292Z",
+  "lastSeenAt": "2026-12-22T20:42:01.292Z",
+  "lastCrawledAt": "2026-12-22T20:42:01.292Z",
+  "inactiveAt": null
+}
