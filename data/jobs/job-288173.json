@@ -1,0 +1,36 @@
+{
+  "id": "crawled-288173",
+  "company": "아캐인",
+  "title": "[ARKAiN] LLM 캐릭터 채팅 서비스 백엔드 개발자(3년 이상)",
+  "role": "기획",
+  "roles": [
+    "기획"
+  ],
+  "reqSkills": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "SQL",
+    "Redis"
+  ],
+  "reqExp": 3,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288173",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "관련없음 관련없음",
+  "employmentType": "정규직",
+  "deadline": "채용시 마감",
+  "salary": "회사내규에 따름 / 면접 시 협의\n연봉검색",
+  "experience": "경력 3년 이상",
+  "keywords": "백엔드, LLM",
+  "updatedAt": "2026-12-24",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-24T20:29:11.481Z",
+  "lastSeenAt": "2026-12-24T20:29:11.481Z",
+  "lastCrawledAt": "2026-12-24T20:29:11.481Z",
+  "inactiveAt": null
+}

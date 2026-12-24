@@ -1,0 +1,33 @@
+{
+  "id": "crawled-288175",
+  "company": "㈜큐로드",
+  "title": "게임QA 담당자 채용 (개발 역량 보유자)",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트",
+    "QA/테스트"
+  ],
+  "reqSkills": [
+    "QA/테스트"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288175",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "온라인PC게임, 모바일게임 RPG, Shooting",
+  "employmentType": "정규직, 계약직 (계약기간 : 2년)",
+  "deadline": "~ 01/24(일)",
+  "salary": "2,800~3,000만원 / 면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "QA, 베타테스터, 게임테스터, 게임프로그래밍, 게임프로그래머",
+  "updatedAt": "2026-12-24",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-24T20:29:11.481Z",
+  "lastSeenAt": "2026-12-24T20:29:11.481Z",
+  "lastCrawledAt": "2026-12-24T20:29:11.481Z",
+  "inactiveAt": null
+}
