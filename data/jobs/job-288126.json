@@ -1,5 +1,5 @@
 {
-  "id": "crawled-287918",
+  "id": "crawled-288126",
   "company": "㈜누리마루학원",
   "title": "[누리마루학원] 웹툰 특강 작가 모집",
   "role": "아트/UI",
@@ -11,7 +11,7 @@
     "Photoshop"
   ],
   "reqExp": 0,
-  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287918",
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288126",
   "hasAssignment": false,
   "assignmentType": "",
   "mainGame": "-",
@@ -21,13 +21,13 @@
   "salary": "회사내규에 따름 / 면접 시 협의\n연봉검색",
   "experience": "무관",
   "keywords": "배경, 원화, 일러스트, 캐릭터원화, 배경원화, 포토샵, 모델링, 캐릭터, 애니메이션, FX, Max, 모델링Smax",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-24",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-12-16T07:18:49.870Z",
-  "lastSeenAt": "2026-12-22T20:42:01.292Z",
-  "lastCrawledAt": "2026-12-22T20:42:01.292Z",
+  "firstSeenAt": "2026-12-24T01:17:42.148Z",
+  "lastSeenAt": "2026-12-24T01:17:42.148Z",
+  "lastCrawledAt": "2026-12-24T01:17:42.148Z",
   "inactiveAt": null
 }

@@ -1,0 +1,41 @@
+{
+  "id": "crawled-288153",
+  "company": "경기게임마이스터고",
+  "title": "게임 개발 강사 채용공고(게임 프로그래밍, 게임 그래픽, 게임 기획, QA)",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트",
+    "아트/UI",
+    "기획",
+    "서버"
+  ],
+  "reqSkills": [
+    "C++",
+    "3D",
+    "밸런싱",
+    "레벨 디자인",
+    "시스템/컨텐츠 기획",
+    "Unity",
+    "3ds Max"
+  ],
+  "reqExp": 3,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288153",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "온라인PC게임, 모바일게임 관련없음",
+  "employmentType": "계약직 (계약기간 : 1년)",
+  "deadline": "~ 12/29(화)",
+  "salary": "시간당 / 60,000원\n연봉검색",
+  "experience": "경력 3년 이상",
+  "keywords": "클라이언트, DirectX, C++, 모바일, 3D, 캐릭터, 게임기획, 밸런스기획, 레벨기획, 시스템기획, 컨텐츠, 게임프로그래밍",
+  "updatedAt": "2026-12-24",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-24T01:17:42.148Z",
+  "lastSeenAt": "2026-12-24T01:17:42.148Z",
+  "lastCrawledAt": "2026-12-24T01:17:42.148Z",
+  "inactiveAt": null
+}
