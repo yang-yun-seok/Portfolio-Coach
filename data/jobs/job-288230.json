@@ -1,16 +1,14 @@
 {
-  "id": "crawled-287106",
+  "id": "crawled-288230",
   "company": "㈜나딕게임즈",
-  "title": "[클로저스] 3D 애니메이터 모집",
+  "title": "[클로저스] 배경원화가 모집",
   "role": "아트/UI",
   "roles": [
     "아트/UI"
   ],
-  "reqSkills": [
-    "3D"
-  ],
-  "reqExp": 0,
-  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=287106",
+  "reqSkills": [],
+  "reqExp": 3,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288230",
   "hasAssignment": false,
   "assignmentType": "",
   "mainGame": "클로저스, 중년기사김봉식",
@@ -18,15 +16,15 @@
   "employmentType": "정규직",
   "deadline": "채용시 마감",
   "salary": "면접 시 협의\n연봉검색",
-  "experience": "무관",
-  "keywords": "3D, 애니메이션",
-  "updatedAt": "2026-11-18",
+  "experience": "경력 3년 이상",
+  "keywords": "배경, 원화, 배경원화",
+  "updatedAt": "2026-12-29",
   "source": "GameJob",
   "catalogManaged": true,
   "status": "active",
   "isActive": true,
-  "firstSeenAt": "2026-11-18T22:29:58.611Z",
-  "lastSeenAt": "2026-12-29T00:05:17.587Z",
-  "lastCrawledAt": "2026-12-29T00:05:17.587Z",
+  "firstSeenAt": "2026-12-29T21:44:25.685Z",
+  "lastSeenAt": "2026-12-29T21:44:25.685Z",
+  "lastCrawledAt": "2026-12-29T21:44:25.685Z",
   "inactiveAt": null
 }

@@ -1,0 +1,38 @@
+{
+  "id": "crawled-288239",
+  "company": "㈜유비펀",
+  "title": "[데카론M] 모바일 MMORPG 서버·클라이언트 개발자 모집 (C# / Unity)",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트",
+    "서버"
+  ],
+  "reqSkills": [
+    "C++",
+    "iOS",
+    "Android",
+    "Unity",
+    "SQL",
+    "Redis"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288239",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "데카론/모바일게임",
+  "gameCategory": "모바일게임 RPG",
+  "employmentType": "정규직",
+  "deadline": "~ 01/29(금)",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "VisualC++, 모바일, iOS, Android, 서버, 시스템관리, 게임프로그래머",
+  "updatedAt": "2026-12-29",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-29T21:44:25.685Z",
+  "lastSeenAt": "2026-12-29T21:44:25.685Z",
+  "lastCrawledAt": "2026-12-29T21:44:25.685Z",
+  "inactiveAt": null
+}
