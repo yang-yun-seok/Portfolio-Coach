@@ -1,0 +1,36 @@
+{
+  "id": "crawled-288268",
+  "company": "아이즈엔터테인먼트",
+  "title": "[주식회사 아이즈엔터테인먼트] AI 게임 기획/개발·디자인 인턴",
+  "role": "클라이언트",
+  "roles": [
+    "클라이언트",
+    "아트/UI",
+    "기획"
+  ],
+  "reqSkills": [
+    "UI/UX 기획",
+    "시스템/컨텐츠 기획",
+    "Machine Learning"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288268",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "검키우기",
+  "gameCategory": "모바일게임 메타버스, 기타",
+  "employmentType": "인턴직 (3개월~6개월 미만)",
+  "deadline": "~ 01/31(일)",
+  "salary": "회사내규에 따름\n연봉검색",
+  "experience": "신입",
+  "keywords": "모바일, UX·UI, 게임기획, 컨텐츠, AI, 챗봇",
+  "updatedAt": "2026-12-30",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-30T21:03:10.564Z",
+  "lastSeenAt": "2026-12-30T21:03:10.564Z",
+  "lastCrawledAt": "2026-12-30T21:03:10.564Z",
+  "inactiveAt": null
+}
