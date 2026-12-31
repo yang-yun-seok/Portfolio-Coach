@@ -1,0 +1,41 @@
+{
+  "id": "crawled-288286",
+  "company": "엠비씨 아카데미 컴퓨",
+  "title": "2027ㅍ떠먹여주는 AI 게임 개발 부트캠프! 대기업 부트캠프",
+  "role": "AI/데이터",
+  "roles": [
+    "AI/데이터",
+    "아트/UI",
+    "기획"
+  ],
+  "reqSkills": [
+    "3D",
+    "UI/UX 기획",
+    "레벨 디자인",
+    "3ds Max",
+    "ZBrush",
+    "시나리오/퀘스트",
+    "밸런싱",
+    "시스템/컨텐츠 기획"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288286",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "-",
+  "gameCategory": "콘솔게임, 멀티플랫폼게임 RPG, VR·AR",
+  "employmentType": "정규직",
+  "deadline": "~ 01/31(일)",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "신입",
+  "keywords": "3D, 연구개발, 기술개발, UX·UI, 레벨, 맵핑, 로우폴리곤, 3DSmax, Zbrush, FX, 시네마틱, 스토리보드아트, 게임기획, 시나리오, 퀘스트, 밸런스기획, 레벨기획, 시스템기획, 컨텐츠, UI·UX",
+  "updatedAt": "2026-12-31",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2026-12-31T21:11:55.093Z",
+  "lastSeenAt": "2026-12-31T21:11:55.093Z",
+  "lastCrawledAt": "2026-12-31T21:11:55.093Z",
+  "inactiveAt": null
+}
