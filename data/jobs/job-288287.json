@@ -1,0 +1,36 @@
+{
+  "id": "crawled-288287",
+  "company": "㈜룡게임",
+  "title": "[룡게임] 2D 로그라이크 게임 기획자 모집(PC)",
+  "role": "기획",
+  "roles": [
+    "기획"
+  ],
+  "reqSkills": [
+    "밸런싱",
+    "레벨 디자인",
+    "시스템/컨텐츠 기획",
+    "UI/UX 기획",
+    "전투/액션 기획"
+  ],
+  "reqExp": 0,
+  "url": "https://www.gamejob.co.kr/Recruit/GI_Read/View?GI_No=288287",
+  "hasAssignment": false,
+  "assignmentType": "",
+  "mainGame": "드래곤 나이트 키우기,소울 헌터 키우기,퇴마검사 키우기,요괴사냥꾼 키우기",
+  "gameCategory": "온라인PC게임, 콘솔게임 Shooting, 기타",
+  "employmentType": "정규직",
+  "deadline": "채용시 마감",
+  "salary": "면접 시 협의\n연봉검색",
+  "experience": "무관",
+  "keywords": "게임기획, 밸런스기획, 레벨기획, 시스템기획, UI·UX, 전투기획, PC게임, 인디게임, 로그라이크, 2D액션",
+  "updatedAt": "2027-01-01",
+  "source": "GameJob",
+  "catalogManaged": true,
+  "status": "active",
+  "isActive": true,
+  "firstSeenAt": "2027-01-01T21:34:59.070Z",
+  "lastSeenAt": "2027-01-01T21:34:59.070Z",
+  "lastCrawledAt": "2027-01-01T21:34:59.070Z",
+  "inactiveAt": null
+}
